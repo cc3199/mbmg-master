@@ -7,11 +7,10 @@
             document.getElementById("scroll-to-top").style.display = "none";
         }
     }
-    // scroll to top function
-    function scrollToTop() {
-        $('html, body').animate({scrollTop: 0}, 750);
-    }
 </script>
-<button id="scroll-to-top" type="button" class="btn btn-link btn-lg" onclick="scrollToTop();" title="Back to Top" aria-label="Back to Top">
-    {% include icons/chevron-double-up.svg %}
-</button>
+<a href="#maincontent" id="scroll-to-top" class="btn btn-link" title="Back to Top">
+    <span class="visually-hidden">Back to top</span>
+    <svg class="bi icon-sprite" role="img" aria-label="Up Arrow">
+        <use href="{{ '/assets/css/cb-icons.svg' | relative_url }}#icon-back-to-top"/>
+    </svg>
+</a>

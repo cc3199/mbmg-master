@@ -1,7 +1,8 @@
 ---
 title: Locations
-layout: locations
+layout: cloud
 permalink: /locations.html
+cloud-fields: site.data.theme.locations-fields
 ---
 
 ## Browse Locations

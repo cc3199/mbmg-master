@@ -1,7 +1,8 @@
 ---
 title: Subjects
-layout: subjects
+layout: cloud
 permalink: /subjects.html
+cloud-fields: site.data.theme.subjects-fields
 ---
 
 ## Browse Subjects

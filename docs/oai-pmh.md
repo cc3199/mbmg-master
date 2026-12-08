@@ -13,7 +13,8 @@ Users will need to investigate the arrangement for registering with a Gateway.
 
 ## Static Repository File
 
-CollectionBuilder implementation of the "Static Repository" is the `oai.xml` file in the root directory.
+CollectionBuilder implementation of the "Static Repository" is the "oai.xml" file in the "utilities" directory.
+The file is only generated during production environment build.
 
 Configuration:
 

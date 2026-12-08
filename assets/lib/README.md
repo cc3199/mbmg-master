@@ -6,3 +6,4 @@ Their licenses are compatible with CollectionBuilder's aim as an open-source, no
 If you are using the theme for another purpose, please review the licenses to ensure your use case qualifies.
 
 They are included in this directory to ensure CollectionBuilder projects can be self-contained and could be run with out connections to external dependencies or an internet connection. 
+

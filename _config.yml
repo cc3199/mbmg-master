@@ -1,7 +1,7 @@
 ##########
-# collectionbuilder-sa
+# collectionbuilder-csv
 # Jekyll Digital Collection Generator
-# https://github.com/CollectionBuilder/collectionbuilder-sa
+# https://github.com/CollectionBuilder/collectionbuilder-csv
 ##########
 
 ##########
@@ -12,7 +12,7 @@ url:
 # path to location on the domain if necessary e.g. /digital/hjccc
 baseurl: /Information/Collections/Furer
 # location of code, the full url to your github repository
-source-code: https://github.com/CollectionBuilder/collectionbuilder-sa
+source-code: https://github.com/CollectionBuilder/collectionbuilder-csv
 
 ##########
 # SITE SETTINGS
@@ -32,8 +32,8 @@ author: Montana Bureau of Mines and Geology
 # Organization branding
 organization-name: "Montana Bureau of Mines and Geology"
 organization-link: https://www.mbmg.mtech.edu/main.asp
-organization-logo-banner: assets\img\MBMG2012LogoTransparent.png
-organization-logo-nav: assets\img\logombmg.png
+organization-logo-banner: assets/img/MBMG2012LogoTransparent.png
+organization-logo-nav: assets/img/logombmg.png
 
 ##########
 # COLLECTION SETTINGS
@@ -43,15 +43,7 @@ organization-logo-nav: assets\img\logombmg.png
 objects: /objects 
 # choose metadata: this is the name of the csv file in your _data directory that describes the objects in your collection
 metadata: furer-metadata
-# page generation settings 
-# "data" value must be the name of the metadata file (other values should be not be changed)
-page_gen:
-  - data: 'furer-metadata'
-    template: 'items'
-    name: 'objectid'
-    dir: 'items'
-    extension: 'html' 
-    filter: 'objectid'  
+# Item pages are generated from the configured metadata by default.
 
 ##########
 # GOOGLE SERVICES [optional!]
@@ -75,7 +67,8 @@ page_gen:
 # (this is done automatically by gh-pages build)
 #
 # ignore stuff
-exclude: [docs/, Rakefile, README.md, LICENSE]
+lib-assets: /assets/lib
+exclude: [docs/, Rakefile, rakelib/, utilities/, README.md, LICENSE, CITATION.cff, CODE_OF_CONDUCT.md, CONTRIBUTING.md, SECURITY.md]
 # compress CSS output
 sass:
   style: compressed
